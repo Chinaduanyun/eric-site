@@ -1,0 +1,292 @@
+{
+  "experience": [
+    {
+      "from": "2026.03",
+      "to": null,
+      "title": [
+        "Mindex｜智能知识库系统",
+        "Mindex | Intelligent Knowledge Base System"
+      ],
+      "body": [
+        "基于「LLM Wiki」模式的智能知识库系统：LLM 将原始资料增量编译为结构化互链 Wiki，知识一次编译、持续维护。负责全栈架构设计、LLM Ingest/Lint/Query 三大管线开发与产品化推进。",
+        "An intelligent knowledge base system built on the 'LLM Wiki' pattern: LLMs incrementally compile raw sources into a structured, interlinked wiki—knowledge is compiled once and maintained over time. Responsible for full-stack architecture design and development of the Ingest/Lint/Query LLM pipelines."
+      ]
+    },
+    {
+      "from": "2024.01",
+      "to": "2025.03",
+      "title": [
+        "AI + SFBT 研究｜奇迹提问可视化平台",
+        "AI + SFBT Research | Miracle Question Visualization Platform"
+      ],
+      "body": [
+        "针对 SFBT 场景中的表达困难，设计在线图像编辑交互平台，整合拖拽操作、AI 图像生成与引导式流程，降低心理表达门槛。使用扣子搭建 AI 对话智能体，完成提示词与工作流编排。",
+        "Designed an online visual editing platform combining drag-and-drop, AI image generation, and guided workflows to lower the barrier to expressing psychological states in SFBT research. Built an AI dialogue agent in Coze for prompt design and workflow orchestration."
+      ]
+    },
+    {
+      "from": "2025.02",
+      "to": "2025.12",
+      "title": [
+        "心理测评游戏化｜面子意识量表 Web App",
+        "Gamified Psychometrics | Face-Consciousness Scale Web App"
+      ],
+      "body": [
+        "基于 PsychoGAT 范式将传统心理量表重设计为游戏化交互体验，搭建 AI 模拟用户测试模块，独立完成 Web 原型部署与可用性验证。",
+        "Redesigned a traditional psychological scale into a gamified interaction flow based on the PsychoGAT paradigm. Built an AI simulated-user testing module and independently deployed the Web prototype for usability validation."
+      ]
+    },
+    {
+      "from": "2023.05",
+      "to": "2025.03",
+      "title": [
+        "AI心理筛查系统研发｜智愈心灵",
+        "AI Mental Health Screening System R&D | Zhiyu Xinling"
+      ],
+      "body": [
+        "围绕大学生心理健康场景，主导用户调研、心理评价系统与对话交互设计，将心理学问题拆解为产品逻辑与体验流程。获挑战杯二等奖，产出一项 AI 心理评估发明专利。",
+        "Led user research, psychometric system design, and conversational interaction design for a college mental-health platform. Turned abstract psychology problems into executable product logic and experience flows. Won a Challenge Cup award and produced an AI-based BPRS assessment patent."
+      ]
+    },
+    {
+      "from": "2024.05",
+      "to": "2024.08",
+      "title": [
+        "UI/UX 研究与设计｜校园资讯 App",
+        "UI/UX Research & Design | Campus Info App"
+      ],
+      "body": [
+        "组织用户访谈与可用性评估，通过启发式评估和认知走查识别校园资讯 App 核心痛点。使用 Axure 与 AI 工具推进原型迭代，输出完整 UX 调研报告。",
+        "Conducted user interviews and usability studies, applying heuristic evaluation and cognitive walkthroughs to identify pain points in a campus information app. Iterated prototypes with Axure and AI tools; delivered a complete UX research report."
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "time": "2025.04",
+      "title": [
+        "发明专利｜一种基于 BPRS 的简明精神病量表的心理评估方法及系统",
+        "Invention Patent | AI Psychological Assessment Method and System Based on BPRS"
+      ],
+      "level": [
+        "国家级",
+        "National"
+      ],
+      "body": [
+        "专利号 202410363734.X。把心理评估方法真正推进到可被系统实现，是我很看重的一步。",
+        "Patent No. 202410363734.X — an important step for me in turning psychological assessment into something that can actually be systematized and implemented."
+      ]
+    },
+    {
+      "time": "2025.05",
+      "title": [
+        "多次获得挑战杯竞赛二等奖",
+        "Multiple Challenge Cup Competition Second Prizes"
+      ],
+      "level": [
+        "校级",
+        "University"
+      ],
+      "body": [
+        "项目：智愈心灵——基于 BPRS 的 AI 心理疾病早期筛查与评估系统。",
+        "Project: Zhiyu Xinling — an AI-based early screening and psychological assessment system built on BPRS."
+      ]
+    },
+    {
+      "time": "2025.09",
+      "title": [
+        "全国大学生心理与行为在线实验精英赛二等奖",
+        "National Student Psychology & Behavior Online Experiment Competition — Second Prize"
+      ],
+      "level": [
+        "校级",
+        "University"
+      ],
+      "body": [
+        "项目：基于 PsychoGAT 范式的游戏化心理量表。",
+        "Project: a gamified psychological scale built on the PsychoGAT paradigm."
+      ]
+    },
+    {
+      "time": "2024.04",
+      "title": [
+        "浙江省大学生多媒体作品设计竞赛二等奖",
+        "Zhejiang Multimedia Design Competition — Second Prize"
+      ],
+      "level": [
+        "省级",
+        "Provincial"
+      ],
+      "body": [
+        "这类视觉表达训练也反过来影响了我今天做产品界面和内容叙事的方式。",
+        "This experience in visual storytelling also shaped the way I think about interface design and product presentation today."
+      ]
+    },
+    {
+      "time": "2023–2025",
+      "title": [
+        "优秀共青团员 / 优秀共青团干部",
+        "Outstanding Communist Youth League Member / Cadre"
+      ],
+      "level": [
+        "校级",
+        "University"
+      ],
+      "body": [
+        "连续多年获得，意味着我并不只是在做个人项目，也长期在真实组织里承担责任。",
+        "Awarded over multiple years — a reminder that I don’t just build personal projects, I also take sustained responsibility in real organizations."
+      ]
+    },
+    {
+      "time": "2023.12–2025.01",
+      "title": [
+        "三好学生、优秀学生干部、二等奖学金等综合荣誉",
+        "Academic & Student Leadership Honors"
+      ],
+      "level": [
+        "校级",
+        "University"
+      ],
+      "body": [
+        "包含社会工作奖学金、社会活动积极分子等。这些称号本身不是重点，背后反映的是稳定输出和长期投入。",
+        "Including merit scholarship, student leadership awards, and social work honors — reflecting consistency and long-term commitment."
+      ]
+    },
+    {
+      "time": "2023",
+      "title": [
+        "视觉中国签约供稿人",
+        "Visual China Group — Contracted Contributor"
+      ],
+      "level": [
+        "行业级",
+        "Industry"
+      ],
+      "body": [
+        "长期供稿，具备专业影像创作与视觉叙事能力。",
+        "Long-term contributor with professional imagery creation and visual storytelling capability."
+      ]
+    },
+    {
+      "time": "2023–2024",
+      "title": [
+        "数据分析专业技能证书 + 优秀心理与行为分析研究员",
+        "Data Analysis Certificate + Psychology & Behavior Research Analyst"
+      ],
+      "level": [
+        "行业级",
+        "Industry"
+      ],
+      "body": [
+        "数据分析专业技能证书（2023）、优秀心理与行为分析研究员 LEVEL I（2024），系统验证数据分析与心理行为研究能力。",
+        "Data Analysis Professional Skills Certificate (2023) and Outstanding Psychology & Behavior Research Analyst LEVEL I (2024), validating data analysis and behavioral research competency."
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "Claude Code",
+      "url": "https://docs.anthropic.com/en/docs/claude-code",
+      "body": [
+        "AI 编程终端，快速理解项目结构、重构原型和推进开发。",
+        "AI coding terminal for understanding codebases, reshaping prototypes, and building faster."
+      ]
+    },
+    {
+      "name": "VS Code",
+      "url": "https://code.visualstudio.com/",
+      "body": [
+        "轻量但高效的编辑器，适合日常开发、脚本整理与多语言协作。",
+        "A lightweight but powerful editor for daily development, scripting, and multi-language work."
+      ]
+    },
+    {
+      "name": "R",
+      "url": "https://www.r-project.org/",
+      "body": [
+        "用于统计分析、实验数据处理与心理学研究中的建模工作。",
+        "Used for statistical analysis, experimental data processing, and research modeling."
+      ]
+    },
+    {
+      "name": "Obsidian",
+      "url": "https://obsidian.md",
+      "body": [
+        "基于本地 Markdown 的知识管理工具，用于研究笔记、任务流和产品思考。",
+        "Local-first Markdown knowledge base for research notes, tasks, and product thinking."
+      ]
+    },
+    {
+      "name": "Coze",
+      "url": "https://www.coze.com",
+      "body": [
+        "用于搭建 AI 对话智能体、设计提示词和编排工作流。",
+        "Great for building AI agents, prompt systems, and workflow orchestration."
+      ]
+    },
+    {
+      "name": "Python",
+      "url": "https://www.python.org",
+      "body": [
+        "用于实验数据处理、分析流程和研究型小工具开发。",
+        "Used for experiment data processing, analysis pipelines, and small research tools."
+      ]
+    },
+    {
+      "name": "Cursor",
+      "url": "https://cursor.com",
+      "body": [
+        "AI 原生编辑器，适合快速从想法走到原型。",
+        "An AI-native editor that helps me move quickly from ideas to prototypes."
+      ]
+    },
+    {
+      "name": "GitHub Copilot",
+      "url": "https://github.com/features/copilot",
+      "body": [
+        "在 Game Jam 和原型开发中高频使用的协作式编码助手。",
+        "A coding companion I used heavily in Game Jam projects and rapid prototyping."
+      ]
+    },
+    {
+      "name": "SPSS",
+      "url": "https://www.ibm.com/products/spss-statistics",
+      "body": [
+        "心理学数据分析、实验结果整理与验证的基础工具。",
+        "A core tool in my psychology experiments and data validation workflow."
+      ]
+    },
+    {
+      "name": "Figma",
+      "url": "https://www.figma.com",
+      "body": [
+        "做界面结构、视觉探索和产品表达时的常用画布。",
+        "My go-to canvas for interface structure, visual exploration, and communicating product ideas."
+      ]
+    },
+    {
+      "name": "Axure",
+      "url": "https://www.axure.com",
+      "body": [
+        "更偏向信息架构与交互流程梳理的原型工具。",
+        "Useful for information architecture and interaction-flow prototyping."
+      ]
+    },
+    {
+      "name": "RStudio",
+      "url": "https://posit.co/download/rstudio-desktop/",
+      "body": [
+        "R 语言分析、可视化与研究型工作流的集成环境。",
+        "My usual environment for R-based analysis, visualization, and research workflows."
+      ]
+    },
+    {
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com",
+      "body": [
+        "快速验证模型能力和多模态交互思路的实验场。",
+        "A quick playground for validating multimodal and model interaction ideas."
+      ]
+    }
+  ]
+}

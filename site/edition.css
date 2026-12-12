@@ -1,0 +1,466 @@
+/* Issue 04 — a printed landscape with three independently moving planes. */
+#jacket {
+  margin-bottom: clamp(56px, 7vw, 128px);
+}
+.mast,
+.strap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.mast {
+  padding: 14px 0;
+  letter-spacing: 0.1em;
+}
+#print {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #becbb7;
+  aspect-ratio: 2.25;
+  --dx: 0;
+  --dy: 0;
+  --exit: 0;
+}
+#print img {
+  position: absolute;
+  pointer-events: none;
+}
+.landscape,
+.reverse {
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+}
+.landscape {
+  filter: saturate(0.74) contrast(0.92);
+  object-position: 50% 53%;
+}
+#print::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(165deg, #18332945, transparent 58%, #14291b60);
+  pointer-events: none;
+}
+#print h1 {
+  margin: 0;
+  font-size: min(27.5vw, 452px);
+  font-weight: 650;
+  line-height: 0.92;
+  color: #fffcdf;
+  letter-spacing: -0.1em;
+}
+#print h1 span,
+#print h1 i {
+  position: absolute;
+  top: 14%;
+  z-index: 2;
+  left: 4.6%;
+}
+#print h1 i {
+  top: 23%;
+  left: auto;
+  right: 6.6%;
+  z-index: 4;
+  letter-spacing: -0.1em;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  margin: 0;
+}
+.cutout {
+  width: 31%;
+  height: auto;
+  left: 37%;
+  top: 6%;
+  z-index: 3;
+  filter: drop-shadow(9px 12px 14px #18241126);
+}
+.byline {
+  position: absolute;
+  bottom: 7%;
+  left: 6%;
+  z-index: 4;
+  letter-spacing: 0.32em;
+  color: #fffde5;
+  font: 500 clamp(18px, 2.2vw, 38px) / 1 var(--serif);
+  text-shadow: 0 1px 5px #13241088;
+}
+.reverse {
+  z-index: 5;
+  clip-path: inset(0 100% 0 0);
+  object-position: 60% 36%;
+}
+.turned .reverse {
+  clip-path: inset(0);
+}
+#focus-mode {
+  position: absolute;
+  z-index: 6;
+  right: 2%;
+  bottom: 4%;
+  background: var(--paper);
+  font-size: 13px;
+  padding: 0 18px;
+  color: var(--ink);
+}
+.strap {
+  padding-top: 24px;
+}
+.strap .intro {
+  font-size: clamp(20px, 2.1vw, 36px);
+}
+.strap .link {
+  margin: 0;
+  flex: none;
+}
+/* Art direction follows the medium of each project. */
+#case-3 .plate {
+  background: white;
+  padding: 4% 4% 12%;
+  box-shadow: 0 8px 22px #362c201c;
+  transform: rotate(-2deg);
+  margin: 4% 2% 8%;
+}
+#case-4 {
+  border-top: 4px solid #254582;
+  color: #193970;
+}
+#case-4 h4 {
+  font-family: inherit;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+}
+#case-4 .plate {
+  outline: 1px solid #25458244;
+}
+#case-5 {
+  background-color: #151714;
+  background-image: conic-gradient(#ffffff07 25%, transparent 0 50%, #ffffff07 0 75%, transparent 0);
+  background-size: clamp(70px, 9vw, 170px) clamp(70px, 9vw, 170px);
+}
+#case-6 .plate {
+  box-shadow:
+    6px -6px #a8b4a9,
+    12px -12px #ced6cd;
+}
+#case-6 .split {
+  padding-top: 16px;
+}
+.plate span {
+  background: var(--ink);
+  color: var(--paper);
+}
+dialog {
+  --accent: #294e3c;
+  background: #e4e9dd;
+  color: var(--accent);
+  width: min(95vw, 1600px);
+  padding: 0 clamp(18px, 3.5vw, 64px) 24px;
+  overscroll-behavior: contain;
+  max-height: 92vh;
+  max-height: 92dvh;
+}
+dialog[data-work='2'] {
+  --accent: #2c493e;
+  background: #e2eee9;
+}
+dialog[data-work='3'] {
+  --accent: #523729;
+  background: #f3e9d6;
+}
+dialog[data-work='4'] {
+  --accent: #143b87;
+  background: #e7eefc;
+}
+dialog[data-work='5'] {
+  --accent: #eeeade;
+  background: #191a18;
+}
+dialog[data-work='6'] {
+  --accent: #f5edcb;
+  background: #29342c;
+}
+.bar {
+  border-bottom: 1px solid;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: inherit;
+  font: 14px/1.4 monospace;
+}
+.bar button {
+  font-size: 17px;
+}
+.spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+  gap: 4%;
+  align-items: center;
+  padding: clamp(28px, 4vw, 70px) 0;
+}
+.spread h2 {
+  font-size: clamp(38px, 4.5vw, 76px);
+  line-height: 1.1;
+  margin: 24px 0;
+  letter-spacing: -0.055em;
+}
+.spread ul {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font: 13px/1.6 monospace;
+}
+.spread li {
+  border-top: 1px solid;
+  padding: 8px 0;
+}
+[data-work='1'] li + li:before {
+  content: '↳ ';
+}
+[data-work='1'] #frame {
+  background-size: 16px 16px;
+  background-image: radial-gradient(#294e3c52 1px, transparent 1px);
+  padding: 6%;
+}
+[data-work='2'] h2,
+[data-work='3'] h2,
+[data-work='6'] h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+}
+[data-work='3'] #frame {
+  border: 12px solid white;
+  border-bottom-width: 40px;
+  transform: rotate(-1deg);
+  box-shadow: 0 8px 20px #33221826;
+}
+[data-work='4'] li {
+  background: var(--accent);
+  padding: 5px 10px;
+  color: white;
+}
+[data-work='5'] h2 {
+  font: bold clamp(44px, 5vw, 84px) / 0.95 var(--serif);
+}
+[data-work='5'] .spread {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+[data-work='5'] aside {
+  order: 2;
+}
+[data-work='6'] #frame {
+  box-shadow:
+    6px -6px #748a74,
+    12px -12px #aabfa8;
+}
+#caption {
+  margin-top: 16px;
+  font-size: 14px;
+}
+#frame,
+#frame img:not(.full) {
+  max-height: 55vh;
+}
+#frame:has(.full) {
+  padding: 0;
+  border: 0;
+  transform: none;
+}
+#next-work {
+  display: block;
+  margin-left: auto;
+  border-top: 1px solid;
+  min-width: 140px;
+  text-align: right;
+}
+.farewell {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(48px, 6vw, 100px) 0;
+  overflow: hidden;
+}
+.farewell img {
+  position: absolute;
+  width: 38%;
+  right: -2%;
+  bottom: 0;
+  z-index: -1;
+  filter: grayscale(1);
+  mix-blend-mode: luminosity;
+}
+.farewell p {
+  font: clamp(20px, 2.4vw, 44px) / 1.5 var(--serif);
+  width: 62%;
+}
+#copy {
+  display: block;
+  margin: 3vw 0 24px;
+  text-align: left;
+  max-width: 100%;
+}
+#copy i {
+  display: block;
+  font-size: min(12.5vw, 200px);
+  letter-spacing: -0.075em;
+}
+#copy span,
+.farewell small {
+  font-size: 14px;
+  display: block;
+  margin-top: 12px;
+}
+.send {
+  font-size: clamp(18px, 2vw, 34px);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#copy:is(:hover, :focus-visible) {
+  opacity: 1;
+  color: #e3e7ac;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .landscape {
+    transform: scale(calc(1.06 + 0.24 * var(--exit))) translate(calc(-2% * var(--dx)), calc(-3% * var(--dy)));
+    transition: transform 0.55s ease-out;
+  }
+  .cutout {
+    transform: translate(calc(6% * var(--dx)), calc(1.5% * var(--dy) + 5% * var(--exit)))
+      scale(calc(1 + 0.11 * var(--exit)));
+    transition: transform 0.26s ease-out;
+  }
+  #print h1 span,
+  #print h1 i {
+    transition:
+      transform 0.34s ease-out,
+      letter-spacing 0.38s;
+    animation: typeset 0.8s cubic-bezier(0.2, 0.7, 0.25, 1);
+  }
+  #print h1 span {
+    transform: translateX(calc(-31% * var(--exit) - 3% * var(--dx)));
+  }
+  #print h1 i {
+    transform: translateX(calc(42% * var(--exit) + 5% * var(--dx)));
+  }
+  #print h1 :is(span, i):hover {
+    letter-spacing: -0.072em;
+  }
+  .reverse {
+    transition: clip-path 0.75s cubic-bezier(0.76, 0, 0.24, 1);
+  }
+  .book {
+    clip-path: inset(calc(16% * var(--arrival, 0)) calc(12% * var(--arrival, 0)));
+  }
+  .research h3 {
+    letter-spacing: calc(-0.03em + 0.06em * var(--arrival, 0));
+  }
+  .game .plate {
+    clip-path: inset(0 calc(55% * var(--arrival, 0)) 0 0);
+  }
+  .farewell img {
+    transform: translateY(calc(18% * var(--arrival, 0)));
+  }
+  dialog[open] .spread,
+  dialog aside h2,
+  #frame img {
+    animation: unfold 0.42s cubic-bezier(0.2, 0.7, 0.25, 1);
+  }
+  @keyframes typeset {
+    from {
+      letter-spacing: -0.15em;
+      opacity: 0.4;
+    }
+  }
+  @keyframes unfold {
+    from {
+      opacity: 0.35;
+      transform: translateY(14px);
+    }
+  }
+}
+@media (max-width: 800px) {
+  .mast {
+    font-size: 10px;
+    letter-spacing: 0;
+    gap: 4px;
+  }
+  #print {
+    aspect-ratio: 0.85;
+  }
+  #print h1 {
+    font-size: 42vw;
+  }
+  #print h1 span {
+    top: 5%;
+    left: 2%;
+  }
+  #print h1 i {
+    top: auto;
+    bottom: 14%;
+    right: 8%;
+    font-size: 0.94em;
+  }
+  .cutout {
+    width: 53%;
+    left: 24%;
+    top: 18%;
+  }
+  .byline {
+    bottom: 6%;
+    font-size: 19px;
+  }
+  #focus-mode {
+    padding: 0 12px;
+    right: 4%;
+    bottom: 3%;
+  }
+  .strap {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .strap .intro {
+    font-size: clamp(20px, 5.4vw, 28px);
+  }
+  #case-4 {
+    margin-top: 26px;
+  }
+  .spread,
+  [data-work='5'] .spread {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  [data-work='5'] aside {
+    order: 0;
+  }
+  .spread h2 {
+    margin: 12px 0;
+    font-size: 34px;
+  }
+  .spread ul {
+    margin-top: 14px;
+  }
+  .bar {
+    gap: 6px;
+  }
+  .farewell {
+    padding-bottom: 48vw;
+  }
+  .farewell img {
+    width: 58%;
+  }
+  .farewell p {
+    width: 100%;
+  }
+  #copy {
+    margin-top: 30px;
+  }
+  #copy i {
+    font-size: 19vw;
+  }
+}

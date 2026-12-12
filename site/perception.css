@@ -1,0 +1,110 @@
+[hidden] {
+  display: none !important;
+}
+#index-mode {
+  border-bottom: 1px solid;
+}
+#folio {
+  position: relative;
+  padding-bottom: var(--space);
+}
+#folio a {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+  font: clamp(30px, 4.4vw, 82px) / 1.3 var(--serif);
+  letter-spacing: -0.04em;
+}
+#folio i {
+  margin-left: auto;
+  font-size: 0.6em;
+}
+#folio a:is(:hover, :focus-visible) {
+  color: var(--moss);
+  opacity: 1;
+}
+#proof {
+  position: absolute;
+  pointer-events: none;
+  width: 35%;
+  right: 11%;
+  top: 0;
+  transform: translateY(-50%) rotate(-6deg);
+  box-shadow: 0 18px 50px #152f273d;
+}
+#folio:not(:hover):not(:focus-within) #proof {
+  visibility: hidden;
+}
+.index-view > :is(article, details) {
+  display: none;
+}
+.lenses {
+  display: flex;
+  gap: clamp(16px, 3vw, 52px);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 24px;
+}
+.lenses button {
+  font-size: 15px;
+  color: var(--moss);
+  border-bottom: 3px solid transparent;
+}
+.lenses button[aria-pressed='true'] {
+  color: var(--ink);
+  border-color: currentColor;
+  font-weight: bold;
+}
+.research .plate img {
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  background: #f3f4f6;
+}
+.lens-note + .lens-note {
+  margin-top: 20px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #proof {
+    transition: top 0.26s ease-out;
+  }
+  #folio a {
+    transition: padding-left 0.22s;
+  }
+  #folio a:is(:hover, :focus-visible) {
+    padding-left: 2vw;
+  }
+  .lens-note {
+    animation: note-in 0.32s ease-out;
+  }
+  @keyframes note-in {
+    from {
+      opacity: 0.35;
+      transform: translateY(9px);
+    }
+  }
+}
+@media (max-width: 800px) {
+  #proof {
+    display: none;
+  }
+  #folio a {
+    font-size: clamp(23px, 6vw, 34px);
+    gap: 12px;
+  }
+  .research .split {
+    gap: 20px;
+    align-items: start;
+  }
+}
+@media print {
+  #focus-mode,
+  #index-mode,
+  .lenses,
+  #folio {
+    display: none;
+  }
+  .index-view > :is(article, details) {
+    display: block;
+  }
+}
